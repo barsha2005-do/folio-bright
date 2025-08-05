@@ -24,7 +24,7 @@ const Hero = () => {
       <div className="container mx-auto px-4 z-10 text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-gradient animate-in">
-            John Developer
+            Barsha Priyadarsini
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-foreground/90 max-w-2xl mx-auto">
             Full Stack Developer & UI/UX Designer crafting beautiful digital experiences 
